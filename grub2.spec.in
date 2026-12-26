@@ -784,6 +784,8 @@ Patch0361: 0361-cmd-search-Rework-of-CVE-2023-4001-fix.patch
 # non-Fedora patches
 Patch1000: 1000-templates-linux_xen-fix-detecting-xsm-policy.patch
 Patch1001: 1001-Hide-os-prober-disabled-warning.patch
+Patch1002: 1002-templates-linux_xen-Properly-load-multiple-initrd-fi.patch
+Patch1003: 1003-templates-linux_xen-Properly-order-the-multiple-init.patch
 
 # Intel TXT support patches
 Patch1100: 1100-i386-msr-Merge-rdmsr.h-and-wrmsr.h-into-msr.h.patch
